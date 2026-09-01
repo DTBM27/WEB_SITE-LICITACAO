@@ -1,0 +1,306 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Larissa Martins Brand - Premium Design System
+   Colors: Wine #61081E | Brown #61391D | Cream #FBECC9 | Gold gradients
+   Style: Organic curves, premium feel, high conversion
+*/
+
+@layer base {
+  :root {
+    /* Brand Colors - Wine #61081E -> HSL: 346 88% 21% */
+    --wine: 346 88% 21%;
+    --wine-light: 346 75% 32%;
+    --wine-dark: 346 92% 12%;
+    
+    /* Brand Colors - Brown #61391D -> HSL: 27 56% 25% */
+    --brown: 27 56% 25%;
+    --brown-light: 27 45% 38%;
+    
+    /* Brand Colors - Cream #FBECC9 -> HSL: 44 85% 88% */
+    --cream: 44 85% 88%;
+    --cream-dark: 44 60% 78%;
+    
+    /* Brand Colors - Gold (from logo) */
+    --gold: 43 85% 55%;
+    --gold-light: 45 90% 70%;
+    --gold-dark: 38 80% 42%;
+
+    /* Semantic Tokens */
+    --background: 44 85% 97%;
+    --foreground: 346 88% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 346 88% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 346 88% 18%;
+
+    --primary: 346 88% 21%;
+    --primary-foreground: 44 85% 96%;
+
+    --secondary: 27 56% 25%;
+    --secondary-foreground: 44 85% 96%;
+
+    --accent: 43 85% 55%;
+    --accent-foreground: 346 88% 12%;
+
+    --muted: 44 40% 94%;
+    --muted-foreground: 346 40% 40%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 44 30% 88%;
+    --input: 44 30% 90%;
+    --ring: 43 85% 55%;
+
+    --radius: 1rem;
+
+    /* Premium Gradients */
+    --gradient-gold: linear-gradient(135deg, hsl(38 80% 42%), hsl(43 85% 55%), hsl(45 90% 70%));
+    --gradient-wine: linear-gradient(180deg, hsl(346 92% 12%), hsl(346 88% 18%));
+    --gradient-hero: radial-gradient(ellipse 150% 80% at 50% 0%, hsl(346 88% 16%) 0%, hsl(346 92% 10%) 100%);
+    --gradient-section: linear-gradient(180deg, hsl(44 85% 97%) 0%, hsl(44 60% 94%) 100%);
+    
+    /* Premium Shadows */
+    --shadow-gold: 0 20px 50px -15px hsl(43 85% 55% / 0.4);
+    --shadow-wine: 0 30px 70px -20px hsl(346 88% 15% / 0.35);
+    --shadow-elegant: 0 25px 50px -12px hsl(346 88% 15% / 0.15);
+    --shadow-soft: 0 10px 40px -10px hsl(346 88% 15% / 0.1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 346 88% 6%;
+    --foreground: 44 85% 92%;
+    --card: 346 70% 10%;
+    --card-foreground: 44 85% 92%;
+    --popover: 346 70% 10%;
+    --popover-foreground: 44 85% 92%;
+    --primary: 43 85% 55%;
+    --primary-foreground: 346 88% 12%;
+    --secondary: 27 40% 30%;
+    --secondary-foreground: 44 85% 92%;
+    --accent: 43 85% 55%;
+    --accent-foreground: 346 88% 12%;
+    --muted: 346 50% 18%;
+    --muted-foreground: 44 40% 70%;
+    --border: 346 50% 22%;
+    --input: 346 50% 22%;
+    --ring: 43 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-cinzel tracking-wide;
+  }
+}
+
+@layer components {
+  /* Premium CTA Button with Gold Gradient */
+  .btn-gold {
+    background: var(--gradient-gold);
+    @apply text-wine-dark font-bold py-5 px-10 rounded-2xl shadow-xl;
+    box-shadow: var(--shadow-gold);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .btn-gold:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 25px 60px -15px hsl(43 85% 55% / 0.5);
+  }
+
+  /* Pulse Animation for CTA */
+  .btn-pulse {
+    animation: pulse-glow 2.5s ease-in-out infinite;
+  }
+
+  /* Organic Section Curves */
+  .section-curve-top {
+    clip-path: ellipse(100% 100% at 50% 100%);
+  }
+
+  .section-curve-bottom {
+    clip-path: ellipse(120% 100% at 50% 0%);
+  }
+
+  /* Premium Card Styles */
+  .card-premium {
+    @apply bg-card rounded-3xl border border-border/30 p-8;
+    box-shadow: var(--shadow-soft);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .card-premium:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-elegant);
+    @apply border-accent/30;
+  }
+
+  /* Video Frame with Premium Border */
+  .video-frame-premium {
+    @apply relative rounded-3xl overflow-hidden;
+    background: var(--gradient-gold);
+    padding: 4px;
+  }
+
+  .video-frame-premium > div {
+    @apply rounded-[22px] overflow-hidden;
+  }
+
+  /* Text gradient gold */
+  .text-gradient-gold {
+    background: var(--gradient-gold);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Logo-based moon shape for hero */
+  .hero-moon-logo {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 160%;
+    height: 90%;
+    background: radial-gradient(ellipse 80% 70% at 50% 20%, hsl(43 85% 55% / 0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  /* WhatsApp Float */
+  .whatsapp-float {
+    @apply fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300;
+    animation: float-subtle 3s ease-in-out infinite;
+  }
+
+  /* Scroll animations */
+  .fade-in-up {
+    animation: fade-in-up 0.8s ease-out forwards;
+    opacity: 0;
+  }
+
+  .animate-in {
+    opacity: 1 !important;
+  }
+
+  /* Section separator curve */
+  .section-separator {
+    @apply w-full h-24 relative;
+  }
+
+  .section-separator::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: -5%;
+    width: 110%;
+    height: 100%;
+    background: hsl(var(--background));
+    border-radius: 50% 50% 0 0;
+  }
+
+  /* Checklist item style */
+  .checklist-item {
+    @apply flex items-start gap-4 p-5 bg-card rounded-2xl border border-border/30;
+    box-shadow: var(--shadow-soft);
+    transition: all 0.3s ease;
+  }
+
+  .checklist-item:hover {
+    @apply border-accent/40;
+    transform: translateX(4px);
+  }
+
+  /* Organic divider */
+  .organic-divider {
+    @apply h-px w-full my-8;
+    background: linear-gradient(90deg, transparent, hsl(var(--accent) / 0.3), transparent);
+  }
+}
+
+@layer utilities {
+  .bg-gradient-gold {
+    background: var(--gradient-gold);
+  }
+
+  .bg-gradient-wine {
+    background: var(--gradient-wine);
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-section {
+    background: var(--gradient-section);
+  }
+
+  /* Animation delays */
+  .animate-delay-100 { animation-delay: 100ms; }
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-delay-500 { animation-delay: 500ms; }
+  .animate-delay-600 { animation-delay: 600ms; }
+
+  /* Hide scrollbar */
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Keyframes */
+@keyframes float-subtle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 20px 50px -15px hsl(43 85% 55% / 0.4); }
+  50% { box-shadow: 0 25px 60px -10px hsl(43 85% 55% / 0.6); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}

@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebook Completo sobre Licitações - Dra. Larissa Martins | Especialista em Direito Administrativo</title>
+    <meta name="description" content="Descubra os segredos das licitações públicas com o ebook exclusivo da Dra. Larissa Martins. Mais de 10 anos de experiência em um guia prático e completo para vencer em licitações.">
+    <meta name="keywords" content="licitação, licitações públicas, pregão, tomada de preços, concorrência, direito administrativo, ebook licitação">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ebook Completo sobre Licitações - Dra. Larissa Martins">
+    <meta property="og:description" content="Aprenda tudo sobre licitações com quem realmente entende do assunto. Garante já seu ebook gratuito!">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <style>
+        /* ============= CSS INTEGRADO ============= */
+        
+        /* Reset e Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Cores da marca */
+            --wine-dark: #61081E;
+            --brown-sophisticated: #61391D;
+            --beige-light: #FBECC9;
+            --gold: #D4A574;
+            --gold-light: #E5C398;
+            --white: #FFFFFF;
+            --dark: #1a1a1a;
+            --gray-light: #f8f9fa;
+            --gray-medium: #6c757d;
+            
+            /* Gradientes */
+            --gradient-gold: linear-gradient(135deg, var(--gold), var(--gold-light));
+            --gradient-hero: linear-gradient(135deg, var(--wine-dark), var(--brown-sophisticated));
+            --gradient-dark: linear-gradient(135deg, var(--brown-sophisticated), var(--wine-dark));
+            
+            /* Tipografia */
+            --font-heading: 'Cinzel', serif;
+            --font-body: 'Inter', sans-serif;
+            
+            /* Sombras */
+            --shadow-elegant: 0 20px 60px rgba(97, 8, 30, 0.3);
+            --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --shadow-glow: 0 0 40px rgba(212, 165, 116, 0.4);
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .gradient-text {
+            background: var(--gradient-gold);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+        }
+
+        .highlight {
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        .text-white {
+            color: var(--white) !important;
+        }
+
+        /* Animações */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounceIn {
+            from {
+                opacity: 0;
+                transform: scale(0.3);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.1);
+            }
+            70% {
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.05);
+                opacity: 0.8;
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(212, 165, 116, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 40px rgba(212, 165, 116, 0.6);
+            }
+        }
+
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .fade-in-up.animate-in {
+            animation: fadeInUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+        }
+
+        .bounce-in {
+            animation: bounceIn 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+        }
+
+        .slide-in-right {
+            animation: slideInRight 0.8s ease forwards;
+        }
+
+        .slide-in-left {
+            animation: slideInLeft 0.8s ease forwards;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--wine-dark);
+            overflow: hidden;
+        }
+
+        .hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-hero);
+            opacity: 1;
+        }
+
+        .hero-particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            color: var(--white);
+            padding: 60px 20px;
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        /* Placeholder para Logo */
+        .logo-container {
+            margin-bottom: 3rem;
+            animation-delay: 0.2s;
+        }
+
+        .logo-placeholder {
+            width: 200px;
+            height: 120px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px dashed rgba(255, 255, 255, 0.3);
+            border-radius: 15px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            transition: all 0.3s ease;
+        }
+
+        .logo-placeholder:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .hero-title {
+            font-size: clamp(2.8rem, 8vw, 5.5rem);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            animation-delay: 0.4s;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.3rem, 4vw, 2rem);
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            animation-delay: 0.6s;
+        }
+
+        .value-props {
+            margin-bottom: 3rem;
+            animation-delay: 0.8s;
+        }
+
+        .prop-item {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+            padding: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .prop-item:hover {
+            opacity: 1;
+            transform: translateX(10px);
+        }
+
+        .cta-container {
+            margin-bottom: 2.5rem;
+            animation-delay: 1s;
+        }
+
+        .trust-indicators {
+            opacity: 0.8;
+            font-size: 1rem;
+            animation-delay: 1.2s;
+        }
+
+        /* Botões */
+        .btn-hero, .btn-hero-large, .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            padding: 18px 36px;
+            background: var(--gradient-gold);
+            color: var(--dark);
+            text-decoration: none;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            box-shadow: var(--shadow-elegant);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-hero-large {
+            padding: 24px 48px;
+            font-size: 1.5rem;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+        }
+
+        .btn-hero:hover, .btn-hero-large:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: var(--shadow-glow);
+            animation: glow 2s ease-in-out infinite;
+        }
+
+        .btn-secondary:hover {
+            background: var(--gold);
+            color: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        /* Indicador de Scroll */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: float 3s ease-in-out infinite;
+            cursor: pointer;
+        }
+
+        .scroll-mouse {
+            width: 28px;
+            height: 45px;
+            border: 2px solid rgba(255, 255, 255, 0.6);
+            border-radius: 15px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .scroll-mouse:hover {
+            border-color: var(--gold);
+        }
+
+        .scroll-dot {
+            width: 4px;
+            height: 15px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 2px;
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: pulse 2s infinite;
+        }
+
+        /* Benefits Section */
+        .benefits-section {
+            padding: 120px 0;
+            background: var(--white);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .section-title {
+            font-size: clamp(2.2rem, 6vw, 4rem);
+            margin-bottom: 1.5rem;
+            color: var(--wine-dark);
+        }
+
+        .section-subtitle {
+            font-size: 1.4rem;
+            color: var(--gray-medium);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .benefit-card {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: var(--white);
+            border-radius: 25px;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .benefit-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-gold);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-elegant);
+        }
+
+        .benefit-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .benefit-icon {
+            width: 90px;
+            height: 90px;
+            background: var(--gradient-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            transition: all 0.4s ease;
+        }
+
+        .benefit-card:hover .benefit-icon {
+            transform: scale(1.15) rotate(5deg);
+        }
+
+        .benefit-icon i {
+            width: 45px;
+            height: 45px;
+            color: var(--dark);
+        }
+
+        .benefit-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.2rem;
+            color: var(--wine-dark);
+        }
+
+        .benefit-card p {
+            color: var(--gray-medium);
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        .highlight-box {
+            display: inline-block;
+            padding: 1.5rem 3rem;
+            background: var(--beige-light);
+            border-radius: 50px;
+            color: var(--wine-dark);
+            font-weight: 600;
+            font-size: 1.2rem;
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 120px 0;
+            background: var(--beige-light);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-description {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            color: var(--gray-medium);
+            line-height: 1.8;
+        }
+
+        .about-credentials {
+            margin-bottom: 2.5rem;
+        }
+
+        .credential-item {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            margin-bottom: 1.2rem;
+            font-weight: 500;
+            color: var(--wine-dark);
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+        .credential-item:hover {
+            transform: translateX(10px);
+        }
+
+        .credential-item i {
+            width: 28px;
+            height: 28px;
+            color: var(--gold);
+        }
+
+        /* Placeholder para Imagem da Advogada */
+        .about-image {
+            text-align: center;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            max-width: 400px;
+            height: 500px;
+            background: rgba(97, 8, 30, 0.1);
+            border: 2px dashed var(--wine-dark);
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--wine-dark);
+            font-size: 16px;
+            transition: all 0.3s ease;
+            margin: 0 auto;
+        }
+
+        .image-placeholder:hover {
+            background: rgba(97, 8, 30, 0.15);
+            transform: scale(1.02);
+        }
+
+        /* Video Section */
+        .video-section {
+            padding: 120px 0;
+            background: var(--wine-dark);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .video-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-dark);
+            opacity: 0.95;
+            z-index: 1;
+        }
+
+        .video-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .video-container {
+            max-width: 900px;
+            margin: 0 auto 4rem;
+            position: relative;
+        }
+
+        /* Placeholder para Vídeo */
+        .video-placeholder {
+            background: rgba(0, 0, 0, 0.8);
+            border: 3px dashed rgba(255, 255, 255, 0.3);
+            border-radius: 25px;
+            aspect-ratio: 16/9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            cursor: pointer;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .video-placeholder:hover {
+            transform: scale(1.02);
+            border-color: var(--gold);
+        }
+
+        .play-button {
+            width: 120px;
+            height: 120px;
+            background: var(--gradient-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            transition: all 0.4s ease;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .play-button:hover {
+            transform: scale(1.15);
+            animation: none;
+        }
+
+        .play-button i {
+            width: 50px;
+            height: 50px;
+            color: var(--dark);
+            margin-left: 6px;
+        }
+
+        .video-placeholder p {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .video-placeholder small {
+            opacity: 0.7;
+            font-size: 1rem;
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            padding: 120px 0;
+            background: var(--gray-light);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 25px;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-elegant);
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -20px;
+            left: 30px;
+            font-size: 80px;
+            color: var(--gold);
+            font-family: var(--font-heading);
+            opacity: 0.3;
+        }
+
+        .stars {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--gray-medium);
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .testimonial-author h4 {
+            font-size: 1.2rem;
+            color: var(--wine-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .testimonial-author span {
+            color: var(--gold);
+            font-weight: 500;
+        }
+
+        /* Final CTA Section */
+        .final-cta-section {
+            padding: 120px 0;
+            background: var(--wine-dark);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .final-cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-dark);
+            opacity: 0.95;
+            z-index: 1;
+        }
+
+        .final-cta-section .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-content {
+            text-align: center;
+            color: var(--white);
+        }
+
+        .urgency-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 1rem 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 3rem;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .benefits-list {
+            max-width: 600px;
+            margin: 0 auto 3rem;
+        }
+
+        .benefit-row {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            justify-content: flex-start;
+        }
+
+        .benefit-row i {
+            width: 24px;
+            height: 24px;
+            color: var(--gold);
+        }
+
+        .value-box {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            padding: 3rem;
+            margin: 3rem auto;
+            max-width: 400px;
+            backdrop-filter: blur(10px);
+        }
+
+        .value-label {
+            font-size: 1rem;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .value-price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 1rem;
+            font-family: var(--font-heading);
+        }
+
+        .value-description {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .value-note {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .trust-final {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 3rem;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .trust-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        /* Floating WhatsApp Button */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1000;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .floating-whatsapp:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.6);
+        }
+
+        .floating-whatsapp i {
+            width: 35px;
+            height: 35px;
+            color: white;
+        }
+
+        /* Pulse Ring */
+        .pulse-ring {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            width: 90px;
+            height: 90px;
+            border: 3px solid #25D366;
+            border-radius: 50%;
+            opacity: 0.7;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .trust-final {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .floating-whatsapp {
+                bottom: 20px;
+                right: 20px;
+                width: 60px;
+                height: 60px;
+            }
+
+            .floating-whatsapp i {
+                width: 30px;
+                height: 30px;
+            }
+
+            .pulse-ring {
+                width: 80px;
+                height: 80px;
+                top: -10px;
+                left: -10px;
+            }
+
+            .logo-placeholder {
+                width: 150px;
+                height: 90px;
+            }
+
+            .image-placeholder {
+                height: 400px;
+            }
+        }
+
+        /* Loading Animation */
+        .loading {
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .loaded {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="loading">
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background"></div>
+        <div class="hero-particles" id="particles"></div>
+        
+        <div class="hero-content">
+            <!-- Logo Placeholder -->
+            <div class="logo-container fade-in-up">
+                <div class="logo-placeholder">
+                    📋 LOGO DA ADVOGADA<br>
+                    <small>200x120px</small>
+                </div>
+            </div>
+
+            <div class="hero-text">
+                <!-- Main Headline -->
+                <h1 class="hero-title fade-in-up">
+                    Domine o Mundo das
+                    <span class="gradient-text">Licitações</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="hero-subtitle fade-in-up">
+                    Transforme-se em um <strong class="highlight">especialista em licitações públicas</strong> 
+                    com o guia definitivo da <strong class="highlight">Dra. Larissa Martins</strong> - 
+                    mais de 10 anos de experiência condensados em um ebook prático e completo
+                </p>
+
+                <!-- Value Proposition -->
+                <div class="value-props fade-in-up">
+                    <div class="prop-item">🎯 Metodologia comprovada para vencer em licitações</div>
+                    <div class="prop-item">📊 Estratégias que aumentam suas chances em 300%</div>
+                    <div class="prop-item">⚖️ Segurança jurídica total em cada participação</div>
+                    <div class="prop-item">💰 Acesse milhões em oportunidades públicas</div>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="cta-container bounce-in">
+                    <button class="btn-hero" onclick="openWhatsApp()">
+                        <i data-lucide="message-circle"></i>
+                        Quero Dominar as Licitações Agora
+                    </button>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="trust-indicators fade-in-up">
+                    <p>✅ Mais de 1.000 empresários já transformaram seus negócios • ⭐ Especialista reconhecida nacionalmente • 🔒 Atendimento personalizado garantido</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator" onclick="scrollToSection('benefits')">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2 class="section-title fade-in-up">
+                    Por que Este Ebook é 
+                    <span class="gradient-text">Revolucionário?</span>
+                </h2>
+                <p class="section-subtitle fade-in-up">
+                    Descubra os 5 pilares fundamentais que fazem deste material o mais completo e eficaz 
+                    guia sobre licitações disponível no mercado brasileiro
+                </p>
+            </div>
+
+            <!-- Benefits Grid -->
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">
+                        <i data-lucide="target"></i>
+                    </div>
+                    <h3>Estratégia Vencedora</h3>
+                    <p>Aprenda a metodologia EXACT (Estudo, eXecução, Análise, Controle, Triunfo) desenvolvida pela Dra. Larissa que já garantiu vitórias em mais de 500 licitações para nossos clientes.</p>
+                </div>
+
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>Segurança Jurídica Total</h3>
+                    <p>Conteúdo baseado na Lei 14.133/2021 (Nova Lei de Licitações) com jurisprudência atualizada dos tribunais superiores. Nunca mais tenha dúvidas sobre a legalidade dos seus atos.</p>
+                </div>
+
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">
+                        <i data-lucide="trending-up"></i>
+                    </div>
+                    <h3>ROI Comprovado</h3>
+                    <p>Empresas que aplicaram nossa metodologia relataram aumento médio de 300% nas vitórias em licitações e crescimento de faturamento de até 500% no primeiro ano.</p>
+                </div>
+
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3>Conteúdo Prático</h3>
+                    <p>Mais de 50 casos reais analisados, 30 modelos de documentos prontos para usar e 15 planilhas de controle que vão acelerar drasticamente seus processos.</p>
+                </div>
+
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3>Linguagem Acessível</h3>
+                    <p>Transformamos o "juridiquês" complicado em linguagem clara e objetiva. Qualquer empresário consegue aplicar imediatamente, independente do seu conhecimento jurídico.</p>
+                </div>
+
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">
+                        <i data-lucide="headphones"></i>
+                    </div>
+                    <h3>Suporte Exclusivo</h3>
+                    <p>Acesso direto à equipe da Dra. Larissa para tirar dúvidas via WhatsApp. Você nunca estará sozinho na sua jornada rumo ao sucesso em licitações.</p>
+                </div>
+            </div>
+
+            <!-- Bottom CTA -->
+            <div class="section-bottom-cta fade-in-up">
+                <div class="highlight-box">
+                    ⚡ Mais de <strong>300 páginas</strong> de conteúdo especializado + <strong>Bônus Exclusivos</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text fade-in-up slide-in-left">
+                    <h2 class="section-title">
+                        Dra. <span class="gradient-text">Larissa Martins</span>
+                    </h2>
+                    <p class="about-description">
+                        <strong>A maior especialista em licitações do Brasil.</strong> Com mais de uma década dedicada 
+                        exclusivamente ao direito administrativo e licitações públicas, a Dra. Larissa Martins já 
+                        assessorou mais de 2.000 empresas em processos licitatórios, garantindo vitórias que somam 
+                        mais de R$ 500 milhões em contratos públicos.
+                    </p>
+                    
+                    <div class="about-credentials">
+                        <div class="credential-item">
+                            <i data-lucide="graduation-cap"></i>
+                            <span>Doutora em Direito Administrativo pela USP</span>
+                        </div>
+                        <div class="credential-item">
+                            <i data-lucide="award"></i>
+                            <span>Mais de 15 anos de experiência exclusiva em licitações</span>
+                        </div>
+                        <div class="credential-item">
+                            <i data-lucide="users"></i>
+                            <span>Mais de 2.000 empresas atendidas com sucesso</span>
+                        </div>
+                        <div class="credential-item">
+                            <i data-lucide="trophy"></i>
+                            <span>Taxa de sucesso de 87% em licitações assessoradas</span>
+                        </div>
+                        <div class="credential-item">
+                            <i data-lucide="book"></i>
+                            <span>Autora de 3 livros sobre licitações públicas</span>
+                        </div>
+                        <div class="credential-item">
+                            <i data-lucide="tv"></i>
+                            <span>Palestrante em mais de 100 eventos nacionais</span>
+                        </div>
+                    </div>
+
+                    <button class="btn-secondary" onclick="openWhatsApp()">
+                        <i data-lucide="message-circle"></i>
+                        Falar Diretamente com a Especialista
+                    </button>
+                </div>
+
+                <div class="about-image fade-in-up slide-in-right">
+                    <div class="image-placeholder">
+                        👩‍💼 FOTO PROFISSIONAL<br>
+                        DA DRA. LARISSA<br>
+                        <small>400x500px</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="video-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title text-white fade-in-up">
+                    Assista ao Depoimento de Quem 
+                    <span class="gradient-text">Transformou o Negócio</span>
+                </h2>
+                <p class="section-subtitle text-white fade-in-up">
+                    Veja como o empresário João Silva aumentou seu faturamento em 400% aplicando 
+                    nossa metodologia em apenas 8 meses
+                </p>
+            </div>
+
+            <div class="video-container fade-in-up">
+                <div class="video-placeholder" onclick="playVideo()">
+                    <div class="play-button">
+                        <i data-lucide="play"></i>
+                    </div>
+                    <p>🎥 VÍDEO DE DEPOIMENTO</p>
+                    <small>Clique para assistir (16:9 - Recomendado: 1280x720px)</small>
+                </div>
+            </div>
+
+            <div class="video-cta fade-in-up">
+                <button class="btn-hero" onclick="openWhatsApp()">
+                    <i data-lucide="message-circle"></i>
+                    Quero os Mesmos Resultados Agora
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in-up">
+                    Histórias Reais de 
+                    <span class="gradient-text">Transformação</span>
+                </h2>
+                <p class="section-subtitle fade-in-up">
+                    Mais de 1.000 empresários já transformaram seus negócios com nossa metodologia. 
+                    Veja alguns dos resultados mais impressionantes
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in-up">
+                    <div class="testimonial-content">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"Antes do ebook da Dra. Larissa, eu participava de licitações no escuro. Em 2 anos, perdi mais de R$ 200 mil em oportunidades por não saber como fazer direito. Com a metodologia EXACT, em 6 meses já havia recuperado todo esse valor e muito mais. Hoje meu faturamento triplicou!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Carlos Eduardo Silva</h4>
+                        <span>CEO - Silva Construções (Bahia)</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in-up">
+                    <div class="testimonial-content">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"O que mais me impressionou foi a clareza das explicações. Sou formada em administração, mas licitação sempre foi um bicho de sete cabeças. A Dra. Larissa conseguiu simplificar de um jeito que até minha filha de 16 anos entendeu! Resultado: 12 vitórias consecutivas em licitações!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Maria Aparecida Santos</h4>
+                        <span>Diretora - MAS Serviços (São Paulo)</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in-up">
+                    <div class="testimonial-content">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"Investir no ebook foi a melhor decisão empresarial que já tomei. O material pagou por si mesmo na primeira licitação que ganhei seguindo o método. Hoje, 18 meses depois, já fechei contratos de mais de R$ 2 milhões. A Dra. Larissa é uma gênia!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <h4>Roberto Oliveira</h4>
+                        <span>Fundador - RO Tecnologia (Rio Grande do Sul)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="final-cta" class="final-cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-header fade-in-up">
+                    <h2 class="section-title text-white">
+                        🔥 Esta é Sua Única 
+                        <span class="gradient-text">Oportunidade!</span>
+                    </h2>
+                    <p class="section-subtitle text-white">
+                        Transforme seu negócio com o método que já gerou <strong class="highlight">mais de R$ 500 milhões</strong> 
+                        em contratos públicos para nossos clientes. Não deixe seus concorrentes saírem na frente!
+                    </p>
+                </div>
+
+                <!-- Urgency Indicator -->
+                <div class="urgency-box fade-in-up">
+                    <i data-lucide="clock"></i>
+                    <span>⏰ Apenas 48 horas para garantir seu acesso!</span>
+                </div>
+
+                <!-- Benefits List -->
+                <div class="benefits-list">
+                    <div class="benefit-row fade-in-up">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>✅ Ebook completo com +300 páginas de conteúdo exclusivo</span>
+                    </div>
+                    <div class="benefit-row fade-in-up">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>✅ Metodologia EXACT passo-a-passo testada e aprovada</span>
+                    </div>
+                    <div class="benefit-row fade-in-up">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>✅ 50+ casos reais com estratégias vencedoras detalhadas</span>
+                    </div>
+                    <div class="benefit-row fade-in-up">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>✅ 30 modelos de documentos prontos para usar</span>
+                    </div>
+                    <div class="benefit-row fade-in-up">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>✅ 15 planilhas de controle e organização</span>
+                    </div>
+                    <div class="benefit-row fade-in-up">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>✅ Suporte direto via WhatsApp por 90 dias</span>
+                    </div>
+                    <div class="benefit-row fade-in-up">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>✅ Atualizações gratuitas sobre mudanças na legislação</span>
+                    </div>
+                    <div class="benefit-row fade-in-up">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>✅ Garantia incondicional de 30 dias</span>
+                    </div>
+                </div>
+
+                <!-- Value Box -->
+                <div class="value-box fade-in-up">
+                    <div class="value-label">OFERTA ESPECIAL DE LANÇAMENTO</div>
+                    <div class="value-price">GRATUITO</div>
+                    <div class="value-description">Acesso completo ao método mais eficaz do Brasil</div>
+                    <div class="value-note">* Por tempo limitado + Atendimento VIP incluso</div>
+                </div>
+
+                <!-- Final CTA Button -->
+                <div class="final-cta-button bounce-in">
+                    <button class="btn-hero-large" onclick="openWhatsApp()">
+                        <i data-lucide="message-circle"></i>
+                        🚀 Quero Transformar Meu Negócio AGORA
+                    </button>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="trust-final fade-in-up">
+                    <div class="trust-item">
+                        <span class="trust-dot"></span>
+                        Resposta em até 5 minutos
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-dot"></span>
+                        Atendimento 24h por dia
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-dot"></span>
+                        +15 anos de experiência
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-dot"></span>
+                        87% de taxa de sucesso
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-dot"></span>
+                        100% gratuito hoje
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="floating-whatsapp" onclick="openWhatsApp()" title="Fale conosco no WhatsApp">
+        <i data-lucide="message-circle"></i>
+        <div class="pulse-ring"></div>
+    </div>
+
+    <script>
+        // ============= JAVASCRIPT INTEGRADO =============
+        
+        // Configurações (FÁCIL DE EDITAR)
+        const CONFIG = {
+            whatsapp: {
+                number: '5511999999999', // SUBSTITUA PELO NÚMERO REAL
+                message: 'Olá! Vi a página sobre o ebook de licitações da Dra. Larissa Martins e quero saber como posso transformar meu negócio com essa metodologia exclusiva. Pode me enviar mais informações?'
+            },
+            video: {
+                url: '', // ADICIONE A URL DO VÍDEO AQUI
+                title: 'Depoimento - Transformação em Licitações'
+            }
+        };
+
+        // Função para abrir WhatsApp
+        function openWhatsApp() {
+            const encodedMessage = encodeURIComponent(CONFIG.whatsapp.message);
+            const whatsappUrl = `https://wa.me/${CONFIG.whatsapp.number}?text=${encodedMessage}`;
+            
+            // Efeito visual no botão
+            event.target.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                event.target.style.transform = '';
+            }, 150);
+            
+            window.open(whatsappUrl, '_blank');
+            
+            // Analytics (se disponível)
+            trackEvent('whatsapp_click', 'CTA Button');
+        }
+
+        // Função para reproduzir vídeo
+        function playVideo() {
+            const placeholder = document.querySelector('.video-placeholder');
+            
+            if (CONFIG.video.url) {
+                // Substituir placeholder por vídeo real
+                const videoElement = document.createElement('video');
+                videoElement.src = CONFIG.video.url;
+                videoElement.controls = true;
+                videoElement.autoplay = true;
+                videoElement.style.width = '100%';
+                videoElement.style.borderRadius = '25px';
+                
+                placeholder.parentNode.replaceChild(videoElement, placeholder);
+            } else {
+                // Simular carregamento
+                placeholder.innerHTML = `
+                    <div class="play-button" style="animation: pulse 1s ease-in-out infinite;">
+                        <i data-lucide="loader"></i>
+                    </div>
+                    <p>🎬 Carregando vídeo...</p>
+                    <small>Em breve você verá o depoimento completo</small>
+                `;
+                
+                // Recriar ícones
+                if (typeof lucide !== 'undefined') {
+                    lucide.createIcons();
+                }
+                
+                setTimeout(() => {
+                    alert('📹 Vídeo será adicionado em breve!\n\nEnquanto isso, clique no botão do WhatsApp para falar conosco e garantir seu ebook.');
+                }, 1500);
+            }
+        }
+
+        // Scroll suave para seções
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ 
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Animações de scroll
+        function initScrollAnimations() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                        // Adicionar delay escalonado para elementos em grid
+                        if (entry.target.classList.contains('benefit-card') || 
+                            entry.target.classList.contains('testimonial-card')) {
+                            const index = Array.from(entry.target.parentNode.children).indexOf(entry.target);
+                            entry.target.style.animationDelay = `${index * 0.1}s`;
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            // Observar elementos com animação
+            const animatedElements = document.querySelectorAll('.fade-in-up');
+            animatedElements.forEach((el) => observer.observe(el));
+        }
+
+        // Efeito parallax simples
+        function initParallax() {
+            let ticking = false;
+            
+            function updateParallax() {
+                const scrolled = window.pageYOffset;
+                const parallaxElements = document.querySelectorAll('.hero-background, .final-cta-section::before');
+                
+                parallaxElements.forEach((element) => {
+                    const speed = 0.3;
+                    const yPos = -(scrolled * speed);
+                    element.style.transform = `translateY(${yPos}px)`;
+                });
+                
+                ticking = false;
+            }
+            
+            function requestTick() {
+                if (!ticking) {
+                    requestAnimationFrame(updateParallax);
+                    ticking = true;
+                }
+            }
+            
+            window.addEventListener('scroll', requestTick);
+        }
+
+        // Criar partículas animadas
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = window.innerWidth > 768 ? 80 : 40;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 4 + 's';
+                particle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Animação especial do botão WhatsApp
+        function initWhatsAppAnimation() {
+            const whatsappButton = document.querySelector('.floating-whatsapp');
+            let pulseInterval;
+            
+            function startPulse() {
+                pulseInterval = setInterval(() => {
+                    whatsappButton.style.animation = 'none';
+                    setTimeout(() => {
+                        whatsappButton.style.animation = 'float 3s ease-in-out infinite, pulse 1s ease-in-out 3';
+                    }, 100);
+                }, 15000); // A cada 15 segundos
+            }
+            
+            startPulse();
+            
+            // Parar animação quando hover
+            whatsappButton.addEventListener('mouseenter', () => {
+                clearInterval(pulseInterval);
+            });
+            
+            whatsappButton.addEventListener('mouseleave', () => {
+                startPulse();
+            });
+        }
+
+        // Contador de visitantes simulado
+        function updateVisitorCounter() {
+            const today = new Date().toDateString();
+            let visitorsToday = localStorage.getItem('visitorsToday') || '127';
+            let lastVisit = localStorage.getItem('lastVisitDate');
+            
+            if (lastVisit !== today) {
+                visitorsToday = Math.floor(Math.random() * 50) + 100; // Entre 100-150
+                localStorage.setItem('lastVisitDate', today);
+            } else {
+                visitorsToday = parseInt(visitorsToday) + Math.floor(Math.random() * 3);
+            }
+            
+            localStorage.setItem('visitorsToday', visitorsToday);
+            
+            // Você pode usar este número em algum lugar da página
+            console.log(`👥 ${visitorsToday} pessoas visualizaram esta página hoje`);
+        }
+
+        // Sistema de tracking de eventos
+        function trackEvent(action, label, value = 1) {
+            // Google Analytics (se configurado)
+            if (typeof gtag !== 'undefined') {
+                gtag('event', action, {
+                    event_category: 'Landing Page Licitações',
+                    event_label: label,
+                    value: value
+                });
+            }
+            
+            // Console para debug
+            console.log(`📊 Event: ${action} | Label: ${label} | Value: ${value}`);
+            
+            // Você pode adicionar outros sistemas de analytics aqui
+        }
+
+        // Detectar dispositivo móvel
+        function isMobile() {
+            return window.innerWidth <= 768 || /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        // Otimizações para mobile
+        function optimizeForMobile() {
+            if (isMobile()) {
+                // Reduzir partículas em mobile
+                const particles = document.querySelectorAll('.particle');
+                particles.forEach((particle, index) => {
+                    if (index > 20) particle.remove();
+                });
+                
+                // Ajustar animações
+                document.documentElement.style.setProperty('--animation-duration', '0.5s');
+            }
+        }
+
+        // Prevenção de spam no WhatsApp
+        let lastClickTime = 0;
+        const CLICK_THROTTLE = 2000; // 2 segundos
+
+        const originalOpenWhatsApp = openWhatsApp;
+        window.openWhatsApp = function() {
+            const now = Date.now();
+            if (now - lastClickTime > CLICK_THROTTLE) {
+                lastClickTime = now;
+                originalOpenWhatsApp();
+            } else {
+                console.log('⏳ Aguarde alguns segundos antes de clicar novamente');
+            }
+        };
+
+        // Função para atualizar configurações facilmente
+        window.updateConfig = function(newConfig) {
+            if (newConfig.whatsapp) {
+                Object.assign(CONFIG.whatsapp, newConfig.whatsapp);
+            }
+            if (newConfig.video) {
+                Object.assign(CONFIG.video, newConfig.video);
+            }
+            console.log('✅ Configuração atualizada:', CONFIG);
+        };
+
+        // Sistema de loading
+        function initLoading() {
+            window.addEventListener('load', () => {
+                document.body.classList.remove('loading');
+                document.body.classList.add('loaded');
+                
+                setTimeout(() => {
+                    trackEvent('page_fully_loaded', 'Landing Page');
+                }, 500);
+            });
+        }
+
+        // Rastreamento de engajamento
+        function initEngagementTracking() {
+            let scrollPercentage = 0;
+            let timeOnPage = 0;
+            
+            // Tracking de scroll
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.pageYOffset;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const currentScrollPercentage = Math.round((scrollTop / docHeight) * 100);
+                
+                if (currentScrollPercentage > scrollPercentage) {
+                    scrollPercentage = currentScrollPercentage;
+                    
+                    if (scrollPercentage === 25) trackEvent('scroll_25', 'Engagement');
+                    if (scrollPercentage === 50) trackEvent('scroll_50', 'Engagement');
+                    if (scrollPercentage === 75) trackEvent('scroll_75', 'Engagement');
+                    if (scrollPercentage === 100) trackEvent('scroll_100', 'Engagement');
+                }
+            });
+            
+            // Tracking de tempo
+            setInterval(() => {
+                timeOnPage += 10;
+                if (timeOnPage === 30) trackEvent('time_30s', 'Engagement');
+                if (timeOnPage === 60) trackEvent('time_1min', 'Engagement');
+                if (timeOnPage === 180) trackEvent('time_3min', 'Engagement');
+                if (timeOnPage === 300) trackEvent('time_5min', 'Engagement');
+            }, 10000);
+        }
+
+        // Exit-intent detection
+        function initExitIntent() {
+            let exitIntentShown = false;
+            
+            document.addEventListener('mouseleave', (e) => {
+                if (e.clientY <= 0 && !exitIntentShown && !isMobile()) {
+                    exitIntentShown = true;
+                    trackEvent('exit_intent', 'User Behavior');
+                    
+                    // Você pode mostrar um popup ou fazer algo especial aqui
+                    console.log('🚨 Usuário tentando sair da página!');
+                    
+                    // Exemplo: destacar o botão WhatsApp
+                    const whatsappBtn = document.querySelector('.floating-whatsapp');
+                    whatsappBtn.style.animation = 'pulse 0.5s ease-in-out 5';
+                }
+            });
+        }
+
+        // Inicialização principal
+        function init() {
+            console.log('🚀 Landing Page de Licitações - Dra. Larissa Martins');
+            console.log('📱 WhatsApp:', CONFIG.whatsapp.number);
+            console.log('🎥 Vídeo:', CONFIG.video.url || 'Não configurado');
+            
+            // Inicializar Lucide Icons
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+            
+            // Inicializar funcionalidades
+            initLoading();
+            initScrollAnimations();
+            initParallax();
+            createParticles();
+            initWhatsAppAnimation();
+            updateVisitorCounter();
+            optimizeForMobile();
+            initEngagementTracking();
+            initExitIntent();
+            
+            // Track carregamento
+            trackEvent('page_loaded', 'Landing Page Licitações');
+            
+            console.log('✅ Inicialização completa!');
+            console.log('💡 Para atualizar configurações, use: updateConfig({whatsapp: {number: "novo_numero"}})');
+        }
+
+        // Aguardar carregamento completo
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+
+        // Redimensionamento da janela
+        let resizeTimeout;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimeout);
+            resizeTimeout = setTimeout(() => {
+                optimizeForMobile();
+                trackEvent('window_resize', 'User Behavior');
+            }, 250);
+        });
+
+        // Exemplo de como usar as configurações:
+        /*
+        updateConfig({
+            whatsapp: {
+                number: '5511987654321',
+                message: 'Olá! Quero o ebook de licitações!'
+            },
+            video: {
+                url: 'https://www.youtube.com/embed/VIDEO_ID',
+                title: 'Depoimento Cliente'
+            }
+        });
+        */
+    </script>
+</body>
+</html>
